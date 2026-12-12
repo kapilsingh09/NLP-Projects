@@ -52,3 +52,7 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000) to use the frontend. It subm
 - A linear model with TF-IDF does not capture nuanced plot meaning or relationships between genres.
 - Predictions can change with the chosen probability threshold and may need calibration.
 - The notebook expects extracted TSV files in its working directory. The FastAPI frontend is a lightweight prototype rather than a production service.
+
+## Author
+
+**Kapil Singh**

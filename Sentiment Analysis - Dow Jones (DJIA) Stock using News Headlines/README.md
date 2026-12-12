@@ -39,3 +39,7 @@ Run the cells in order to inspect the data, preprocess headlines, train the mode
 - The notebook's train/test approach may not reflect real forecasting; time-aware validation and leakage checks are needed for that.
 - Market movement depends on many factors beyond news text, and labels can be noisy.
 - This is an educational experiment, not financial advice or a trading signal.
+
+## Author
+
+**Kapil Singh**

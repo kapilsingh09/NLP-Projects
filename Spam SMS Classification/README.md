@@ -42,4 +42,6 @@ _**Note: Evaluation scores are obtained using cross validation.**_
 ![Prediction](readme-resources/prediction.PNG)
 
 
-_**Do ⭐ the repository, if it helped you in anyway.**_
+## Author
+
+**Kapil Singh**

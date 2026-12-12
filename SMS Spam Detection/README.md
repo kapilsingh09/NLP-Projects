@@ -69,3 +69,7 @@ This is useful for learning text preprocessing and building a local spam-filter 
 - Short or ambiguous messages can be misclassified; false positives can hide legitimate messages.
 - The saved pickle files must match the preprocessing and vectorizer expected by the app. Only load pickle files from a trusted source.
 - The app scripts are prototypes and do not provide production security, monitoring, or deployment configuration.
+
+## Author
+
+**Kapil Singh**

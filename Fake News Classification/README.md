@@ -38,3 +38,7 @@ This is suitable for NLP coursework, experimentation with news-text features, an
 - The result depends on the dataset's labels, time period, and source distribution; it may not generalize to current news.
 - The notebook's Google Drive paths need to be adjusted outside its original Colab setup.
 - Automated fake-news labels can cause harm if used as definitive judgments without human review.
+
+## Author
+
+**Kapil Singh**

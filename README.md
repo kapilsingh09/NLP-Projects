@@ -1,37 +1,45 @@
 # NLP Projects
 
-A collection of hands-on natural language processing projects built with Python. Each project has its own folder, notebook, data files, and README with project-specific instructions.
+A curated collection of natural language processing projects by **Kapil Singh**. The projects explore text preprocessing, feature engineering, supervised machine learning, multi-label classification, sentiment analysis, and spam detection using Python.
 
 ## Projects
 
-| Project | What it explores |
+| Project | Task |
 |---|---|
-| [Fake News Classification](./Fake%20News%20Classification/) | Classifying news articles as fake or real from their text |
-| [Movie Genre Classification with Multi-label Output](./Movie%20Genre%20Classification%20with%20Multi-label%20Output/) | Predicting several genres from a movie plot summary |
-| [Quora Question Pairs](./Quora%20Question%20Pairs/) | Detecting whether two questions have the same meaning |
-| [SMS Spam Detection](./SMS%20Spam%20Detection/) | Classifying messages as spam or ham, with small web app examples |
+| [Fake News Classification](./Fake%20News%20Classification/) | Classifies news text as fake or real |
+| [Movie Genre Classification](./Movies%20Genre%20Classification/) | Predicts movie genres from metadata and plot text |
+| [Movie Genre Classification with Multi-label Output](./Movie%20Genre%20Classification%20with%20Multi-label%20Output/) | Predicts multiple genres for a movie plot |
+| [Quora Question Pairs](./Quora%20Question%20Pairs/) | Detects duplicate question pairs |
+| [SMS Spam Detection](./SMS%20Spam%20Detection/) | Builds SMS spam classifiers and includes web app examples |
+| [Sentiment Analysis - DJIA Stock Headlines](./Sentiment%20Analysis%20-%20Dow%20Jones%20(DJIA)%20Stock%20using%20News%20Headlines/) | Studies sentiment and headline features for market-direction classification |
+| [Sentiment Analysis - Restaurant Reviews](./Sentiment%20Analysis%20-%20Restaurant%20Reviews/) | Classifies restaurant review text by sentiment |
+| [Spam SMS Classification](./Spam%20SMS%20Classification/) | Performs SMS spam/ham classification with EDA and model evaluation |
 
-## Why this collection?
+## Topics Covered
 
-These projects are learning-oriented examples for exploring common NLP workflows: inspecting text data, cleaning and tokenizing it, engineering features, training classifiers, and trying predictions. Keeping the notebooks together makes it easier to compare approaches to different text problems.
+- Text cleaning and normalization
+- Tokenization, stopword removal, stemming, and lemmatization
+- Bag-of-words, TF-IDF, and n-gram features
+- Naive Bayes, Logistic Regression, Decision Trees, and Random Forest
+- Multi-label and binary classification
+- Exploratory data analysis and model evaluation
+- Local notebook and web app workflows
 
-## Good uses
+## Getting Started
 
-- Learning and demonstrating introductory NLP and machine-learning workflows
-- Exploring text classification and multi-label prediction
-- Adapting notebook examples for classroom exercises or prototypes
+1. Open a project folder.
+2. Read that project's README.
+3. Open the notebook in Jupyter Notebook, JupyterLab, or Google Colab.
+4. Install the libraries requested by the notebook.
+5. Add or extract the project dataset at the path expected by the code.
+6. Run the notebook cells in order.
+
+Python dependencies and dataset paths vary between projects. No shared dependency file or virtual environment is included at the collection level.
 
 ## Limitations
 
-- Results depend on the supplied datasets and should not be assumed to generalize to new populations or real-world data.
-- Several notebooks use paths configured for Google Colab or local dataset files; update those paths to match your environment.
-- These are educational projects, not production services. Review model quality, data rights, privacy, and operational requirements before adapting them for deployment.
+These are educational and experimental projects. Dataset quality, historical labels, preprocessing choices, class balance, and validation strategy can all affect results. The notebooks and web app examples are not production-ready systems.
 
-## Getting started
+## Author
 
-1. Open a project folder and read its README for dataset and run instructions.
-2. Open the `.ipynb` notebook in Jupyter Notebook, JupyterLab, or Google Colab.
-3. Install that notebook's dependencies and make the dataset available at the path expected by the code.
-4. Run the notebook from top to bottom.
-
-Python libraries and dataset requirements vary by project; there is no shared environment or dependency file at this collection level.
+**Kapil Singh**

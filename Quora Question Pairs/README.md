@@ -10,7 +10,7 @@ This repository contains notebooks for exploring, preprocessing, and modeling du
 - duplicate-question-pairs.ipynb
 - suplicate-question-pairs-v2.ipynb
 
-## What I Did
+## Project Work
 
 - Loaded and explored the Quora Question Pairs dataset
 - Performed data cleaning and preprocessing
@@ -24,9 +24,9 @@ This repository contains notebooks for exploring, preprocessing, and modeling du
 
 ## Current Status
 
-For now, this project is completed with good feature engineering and a solid understanding of the problem.
+The notebooks currently provide completed feature engineering and a baseline understanding of the duplicate-question problem.
 
-I will complete this project later with different algorithms and improve the model further.
+Future improvements can include additional algorithms and model tuning.
 
 ## Future Plans
 
@@ -35,7 +35,7 @@ I will complete this project later with different algorithms and improve the mod
 - Build a web application for this project
 - Make the project more interactive and user-friendly
 
-So wait for it, folks — a web app version is coming soon!
+The project can later be extended with an interactive web application.
 
 ## Tech Stack
 
@@ -50,3 +50,7 @@ So wait for it, folks — a web app version is coming soon!
 ## Motivation
 
 The goal of this project is to understand how semantic similarity between questions can be predicted using NLP and machine learning.
+
+## Author
+
+**Kapil Singh**
